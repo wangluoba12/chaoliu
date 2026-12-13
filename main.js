@@ -699,7 +699,7 @@ function detail(sourceId) {
       // 不按画质拆集；取流时在 resolveMedia 里自动选最高画质
       videoUrl: path + "|" + (hasSource ? "auto" : "nosource"),
       referer: pageUrl,
-      pageUrl: pageUrl,
+      playPage: pageUrl,
     },
   ];
 
